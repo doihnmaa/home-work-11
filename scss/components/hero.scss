@@ -1,0 +1,41 @@
+.hero {
+    text-align: left;
+    padding: 60px 20px;
+  
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+  
+    p {
+      font-size: 16px;
+      line-height: 28px;
+      color: $color-gray;
+      margin-bottom: 30px;
+    }
+  
+    button {
+      @include button;
+    }
+  
+    @include tablet {
+      h1 {
+        font-size: 28px;
+      }
+  
+      p {
+        font-size: 15px;
+      }
+    }
+  
+    @include phone {
+      h1 {
+        font-size: 24px;
+      }
+  
+      button {
+        width: 100%;
+        padding: 15px;
+      }
+    }
+  }

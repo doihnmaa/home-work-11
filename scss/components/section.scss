@@ -1,0 +1,23 @@
+.section {
+    padding: $padding-section;
+    text-align: center;
+    background-color: $color-white;
+  
+    h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+  
+    p {
+      font-size: 16px;
+      max-width: 550px;
+      margin: 0 auto;
+      color: $color-gray;
+    }
+  
+    @include phone {
+      p {
+        padding: 0 10px;
+      }
+    }
+  }

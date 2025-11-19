@@ -1,0 +1,28 @@
+header {
+    padding: 30px 20px;
+  
+    nav {
+      ul {
+        @include flex-center(20px);
+        list-style: none;
+        flex-wrap: wrap;
+        font-size: 14px;
+  
+        li {
+          text-transform: uppercase;
+          cursor: pointer;
+  
+          &:first-child {
+            color: $color-accent;
+          }
+        }
+      }
+    }
+  
+    @include tablet {
+      nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+    }
+  }

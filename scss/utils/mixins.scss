@@ -1,0 +1,15 @@
+@mixin flex-center($gap: 0) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: $gap;
+}
+  
+@mixin button($bg: $color-accent, $color: $color-white) {
+    padding: 15px 40px;
+    background-color: $bg;
+    color: $color;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
